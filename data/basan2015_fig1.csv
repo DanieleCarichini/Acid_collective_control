@@ -1,0 +1,35 @@
+# Basan et al. 2015, Nature 528:99, Fig. 1 source data (Source data to Fig. 1, nature.com/articles/nature15765)
+# Jac = acetate excretion rate (mM/OD600/h); growth_rate in 1/h; MOPS minimal medium, 37 C, batch
+# group: wt = black symbols (NCM3722, various carbon sources); titration = purple symbols; aa7 = black diamonds (+7 amino acids)
+group,strain,carbon_source,inducer_3MBA_uM,growth_rate_per_h,Jac_mM_per_OD600_per_h,symbol
+wt,NCM3722,glucose 0.2%,,1.01,2.32,circle
+wt,NCM3722,lactose 0.2%,,1.03,2.84,triangle
+wt,NCM3722,glycerol 0.2%,,0.72,0.07,square
+wt,NCM3722,arabinose 0.2%,,0.99,2.67,circled_x
+wt,NCM3722,sorbitol 0.2%,,0.55,-0.01,circled_x
+wt,NCM3722,galactose 0.2%,,0.56,-0.01,circled_x
+wt,NCM3722,melibiose 0.2%,,0.69,0.00,circled_x
+wt,NCM3722,maltose 0.2%,,0.78,-0.09,circled_x
+wt,NCM3722,fructose 0.2%,,0.72,0.00,circled_x
+wt,NCM3722,mannitol 0.2%,,0.93,1.44,circled_x
+wt,NCM3722,mannose 0.2%,,0.45,0.00,circled_x
+wt,NCM3722,glucose-6-phosphate 20 mM,,1.14,4.07,circled_x
+titration,NQ1243 (titratable PtsG),glucose 0.2%,0,0.58,0.00,circle
+titration,NQ1243 (titratable PtsG),glucose 0.2%,20,0.64,0.02,circle
+titration,NQ1243 (titratable PtsG),glucose 0.2%,300,0.82,0.62,circle
+titration,NQ1243 (titratable PtsG),glucose 0.2%,800,0.95,2.06,circle
+titration,NQ381 (titratable LacY),lactose 0.2%,0,0.35,-0.01,triangle
+titration,NQ381 (titratable LacY),lactose 0.2%,25,0.55,-0.01,triangle
+titration,NQ381 (titratable LacY),lactose 0.2%,50,0.65,-0.01,triangle
+titration,NQ381 (titratable LacY),lactose 0.2%,100,0.76,-0.01,triangle
+titration,NQ381 (titratable LacY),lactose 0.2%,400,0.87,0.96,triangle
+titration,NQ381 (titratable LacY),lactose 0.2%,800,0.92,2.30,triangle
+titration,NQ636 (glpK mutant),glycerol 0.2%,,0.97,1.98,square
+titration,NQ638 (glpK mutant),glycerol 0.2%,,0.90,1.38,square
+titration,NQ640 (glpK mutant),glycerol 0.2%,,0.95,1.76,square
+aa7,NCM3722 + 7 aa,glucose 0.2%,,1.09,3.78,diamond
+aa7,NCM3722 + 7 aa,lactose 0.2%,,1.16,4.15,diamond
+aa7,NCM3722 + 7 aa,mannitol 0.2%,,1.04,3.06,diamond
+aa7,NCM3722 + 7 aa,maltose 0.2%,,0.78,0.58,diamond
+aa7,NCM3722 + 7 aa,glycerol 0.2%,,0.80,-0.01,diamond
+aa7,NCM3722 + 7 aa,glucose-6-phosphate 20 mM,,1.26,4.18,diamond
